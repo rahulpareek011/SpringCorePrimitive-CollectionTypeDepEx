@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+
+	<bean id="ss" class="com.app.rahul.Student"><!--ID and fully qualified class name-->
+		<property name="name" value="Ajay"/>
+		
+		<!--List conllection injection-->
+		<property name="phones">
+			<list>
+				<value>9992492238</value>
+				<value>9392892323</value>
+				<value>9322492325</value>
+				<value>9392472329</value>
+			</list>
+		</property>
+		
+		<property name="addresses">
+			<set>
+				<value>Bhopal</value>
+				<value>Jaipur</value>
+				<value>Indore</value>
+				<value>Noida</value>
+			</set>
+		</property>
+		
+		<property name="courses">
+			<map>
+				<entry key="Java" value="12 month"/>
+				<entry key="Python" value="6-8 month"/>
+				<entry key="MERN" value="6 month"/>
+			</map>
+		</property>
+		
+	</bean>
+</beans>
